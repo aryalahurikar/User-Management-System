@@ -1,0 +1,136 @@
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+}
+
+/* ===== NAVBAR ===== */
+.nav-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  background-color: #333;
+  padding: 15px;
+  margin: 0;
+  list-style: none;
+}
+
+.nav-list li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.nav-list li a:hover {
+  background-color: #555;
+}
+
+.nav-list li a.active {
+  background-color: crimson;
+}
+
+/* ===== USER LIST ===== */
+.user-container {
+  width: 80%;
+  margin: 30px auto;
+}
+
+/* Remove default ul */
+.user-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* HEADER */
+.user-list-head {
+  display: flex;
+  background-color: #333;
+  color: white;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.user-list-head li {
+  flex: 1;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* DATA ROWS */
+.user-list:not(.user-list-head) li {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  margin-top: 10px;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+  transition: 0.2s;
+}
+
+/* ROW CONTENT */
+.user-list:not(.user-list-head) li h2 {
+  flex: 1;
+  text-align: center;
+  margin: 0;
+  padding: 12px;
+  font-size: 16px;
+}
+
+/* HOVER */
+.user-list:not(.user-list-head) li:hover {
+  background-color: #f1f1f1;
+}
+
+/* ALTERNATE ROW COLOR */
+.user-list:not(.user-list-head) li:nth-child(even) {
+  background-color: #f3f3f3;
+}
+
+/* ===== FORM ===== */
+.user-form {
+  width: 300px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* HEADING */
+.user-form h1 {
+  margin-bottom: 20px;
+}
+
+/* INPUTS */
+.user-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* BUTTON */
+.user-form button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background-color: crimson;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.user-form button:hover {
+  background-color: darkred;
+}
